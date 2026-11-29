@@ -262,7 +262,7 @@ startup_timeout_sec = 60
 Подключение сохраняется в томе `itmo-mcp`:
 
 ```bash
-docker run -it --rm -v itmo-mcp:/state ghcr.io/alllexey-dev/itmo-mcp:v0.3.1 pair
+docker run -it --rm -v itmo-mcp:/state ghcr.io/alllexey-dev/itmo-mcp:v0.4.0 pair
 ```
 
 ```json
@@ -270,7 +270,7 @@ docker run -it --rm -v itmo-mcp:/state ghcr.io/alllexey-dev/itmo-mcp:v0.3.1 pair
   "mcpServers": {
     "itmo": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "-v", "itmo-mcp:/state", "ghcr.io/alllexey-dev/itmo-mcp:v0.3.1", "--stdio"]
+      "args": ["run", "-i", "--rm", "-v", "itmo-mcp:/state", "ghcr.io/alllexey-dev/itmo-mcp:v0.4.0", "--stdio"]
     }
   }
 }
@@ -286,7 +286,7 @@ docker run -d --name itmo-mcp -p 8080:8080 \
   -e ITMO_MCP_HTTP_TOKEN="$(openssl rand -hex 32)" \
   -e ITMO_MCP_HTTP_ALLOWED_HOSTS=mcp.example.com \
   -v itmo-mcp:/state \
-  ghcr.io/alllexey-dev/itmo-mcp:v0.3.1
+  ghcr.io/alllexey-dev/itmo-mcp:v0.4.0
 ```
 
 | Переменная | Назначение |

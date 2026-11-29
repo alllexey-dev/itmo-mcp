@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 - 2026-11-29
 
 - `pair --itmo-cookie` and `renew --itmo-cookie` (also `setup --itmo-cookie`) use pairing protocol 2 (ITMO.Widgets
   ADR 0040): `clientId: "itmo-mcp"` and `grants` instead of `client` and `scopes`. `pair` asks for the `--scopes`
