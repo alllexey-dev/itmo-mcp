@@ -146,7 +146,7 @@ npx -y itmo-mcp setup
 | Команда | Что делает |
 |---|---|
 | `itmo-mcp pair` | Подключение по QR-коду (`--name`, `--scopes reviews:read,links:read,sport:queue`, `--itmo-cookie`) |
-| `itmo-mcp setup` | `pair`, затем добавляет сервер в Claude Code, Codex и Cursor (спрашивает про каждый); те же флаги |
+| `itmo-mcp setup` | `pair`, если сервер ещё не подключён, затем добавляет сервер в Claude Code, Codex и Cursor (спрашивает про каждый); те же флаги. Доступы подключённого сервера меняет `renew` |
 | `itmo-mcp status` | Доступы, состояние входа в ИТМО и дата его окончания, чего не хватает для БАРС, доступность ITMO.Widgets |
 | `itmo-mcp renew` | Новый вход в ИТМО для того же подключения (QR-код ещё раз); `--itmo-cookie` просит и полный доступ |
 | `itmo-mcp unpair` | Завершает свою сессию ITMO.ID, отключает сервер в ITMO.Widgets и стирает его данные |
@@ -304,7 +304,7 @@ claude mcp add --transport http itmo https://mcp.example.com/mcp --header "Autho
 Из Codex (токен берётся из переменной окружения `ITMO_MCP_TOKEN`):
 
 ```bash
-codex mcp add itmo --url https://mcp.example.com/mcp --bearer-token-env ITMO_MCP_TOKEN
+codex mcp add itmo --url https://mcp.example.com/mcp --bearer-token-env-var ITMO_MCP_TOKEN
 ```
 
 ## Приватность
