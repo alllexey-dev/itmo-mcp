@@ -1,6 +1,6 @@
 # Test fixtures
 
-All fixtures are synthetic. They contain no real names, ISU numbers or other personal data.
+Fixtures are synthetic or sanitized live responses. They contain no real names, ISU numbers or other personal data.
 
 - Files without a `-live` origin below come from the MIT-licensed
   [my-itmo-api](https://github.com/alllexey-dev/my-itmo-api) KMP fixtures
