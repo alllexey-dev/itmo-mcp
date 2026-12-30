@@ -325,6 +325,8 @@ codex mcp add itmo --url https://mcp.example.com/mcp --bearer-token-env-var ITMO
 | [itmo-widgets-agent](https://github.com/alllexey-dev/itmo-widgets-agent) | Агент для компьютера или сервера: автозапись на спорт без телефона |
 | **itmo-mcp** (этот репозиторий) | MCP-сервер ИТМО для Claude, Codex, Cursor и других ассистентов |
 | [my-itmo-api](https://github.com/alllexey-dev/my-itmo-api) | Библиотека для My ITMO и БАРС: Kotlin Multiplatform и Java |
+| [itmo-map](https://github.com/alllexey-dev/itmo-map) | Карта кампуса и редактор планов |
+| [itmo-widgets-feedback](https://github.com/alllexey-dev/itmo-widgets-feedback) | Сайт обратной связи: ошибки, идеи и голосование |
 
 ## Разработчикам
 
